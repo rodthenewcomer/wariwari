@@ -1,6 +1,11 @@
 {
   "avis": [
     {
+      "title": "Transactions Sur Dossier",
+      "date": "2026-12-01",
+      "pdf": "https://www.brvm.org/sites/default/files/20261130_-_avis_ndeg345_brvmdg_-_transactions_sur_dossier.pdf"
+    },
+    {
       "title": "GREEN BOND SWAMI AGRI 7,00 % 2026-2031 (SWAS.O1) :  Résultat de première cotation",
       "date": "2026-11-17",
       "pdf": "https://www.brvm.org/sites/default/files/20261117_-_avis_ndeg336_brvmdg_-_resultats_de_premiere_cotation_-_green_bond_swami_agri_700_2026-2031_swas.o1.pdf"
@@ -144,11 +149,6 @@
       "title": "SUCRIVOIRE S.A : Suspension de la cotation",
       "date": "2026-09-17",
       "pdf": "https://www.brvm.org/sites/default/files/20260916_-_avis_ndeg269_brvmdg_-_suspension_-_sucrivoire_ci.pdf"
-    },
-    {
-      "title": "SICOR S.A : Suspension de la cotation",
-      "date": "2026-09-17",
-      "pdf": "https://www.brvm.org/sites/default/files/20260916_-_avis_ndeg268_brvmdg_-_suspension_-_sicor_ci.pdf"
     }
   ],
   "operations": [
