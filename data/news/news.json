@@ -1,5 +1,35 @@
 [
  {
+  "title": "BRVM : Orange CI donne le tempo à une séance largement haussière",
+  "link": "https://www.sikafinance.com/marches/brvm-orange-ci-donne-le-tempo-a-une-seance-largement-haussiere_66067",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-01T15:33:42+00:00",
+  "summary": "La BRVM signe une reprise particulièrement vigoureuse pour cette deuxième séance de la semaine. Après avoir renoué avec la hausse la veille, le march...",
+  "tickers": [
+   "ORAC"
+  ]
+ },
+ {
+  "title": "Coris Bank International Sénégal accompagne RYSAMM Holding S.A dans l’acquisition des actifs d’Oryx Energies SA",
+  "link": "https://www.sikafinance.com/marches/coris-bank-international-senegal-accompagne-rysamm-holding-sa-dans-lacquisition-des-actifs-doryx-energies-sa_66066",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-01T15:13:01+00:00",
+  "summary": "Coris Bank International Sénégal (CBI Sénégal) et RYSAMM Holding S.A ont procédé ce jour à la signature d'une convention de financement destiné...",
+  "tickers": [
+   "CBIBF"
+  ]
+ },
+ {
+  "title": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?",
+  "link": "https://www.sikafinance.com/premium/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-01T10:22:47+00:00",
+  "summary": "Le changement de contrôle d'Unilever Côte d'Ivoire révèle une configuration atypique sur le marché financier régional. Trois sociétés se...",
+  "tickers": [
+   "UNLC"
+  ]
+ },
+ {
   "title": "Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son",
   "link": "https://www.financialafrik.com/2026/11/30/coup-de-trafalgar-a-la-brvm-coris-bank-cote-divoire-franchit-le-mur-du-son/",
   "source": "Financial Afrik",
@@ -1177,36 +1207,6 @@
    "SCRC",
    "SIVC",
    "BNBC"
-  ]
- },
- {
-  "title": "Le résultat net de BOA Sénégal progresse de 11% à fin septembre 2026",
-  "link": "https://www.sikafinance.com/premium/le-resultat-net-de-boa-senegal-progresse-de-11-a-fin-septembre-2026_65162",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-22T07:03:38+00:00",
-  "summary": "Dans un environnement bancaire où la croissance des revenus et la maîtrise des risques demeurent des enjeux majeurs, BOA Sénégal poursui...",
-  "tickers": [
-   "BOAC"
-  ]
- },
- {
-  "title": "Bank of Africa : BMCE Capital Markets lance FX Direct Mobile pour les opérations de change",
-  "link": "https://www.financialafrik.com/2026/10/22/bank-of-africa-bmce-capital-markets-lance-fx-direct-mobile-pour-les-operations-de-change/",
-  "source": "Financial Afrik",
-  "publishedAt": "2026-10-22T07:00:12+00:00",
-  "summary": "Ce contenu est réservé aux membres. Visitez le site et connectez-vous ou bien adhérez pour le lire. Lire la suite»",
-  "tickers": [
-   "BOAC"
-  ]
- },
- {
-  "title": "BRVM : Total Sénégal gagne plus de 7 % dans un marché toujours attentiste",
-  "link": "https://www.sikafinance.com/marches/brvm-total-senegal-gagne-plus-de-7-dans-un-marche-toujours-attentiste_65150",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-21T14:36:46+00:00",
-  "summary": "La BRVM peine à retrouver son souffle. Pour cette nouvelle séance, la tendance baissière se prolonge, avec une large prédominance des valeurs en recu...",
-  "tickers": [
-   "TTLS"
   ]
  }
 ]
