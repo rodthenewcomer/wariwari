@@ -1,5 +1,38 @@
 [
  {
+  "id": "prix-CABC-2026-12-04-08e8d3c28b",
+  "type": "prix",
+  "ticker": "CABC",
+  "title": "CABC : -6,15 % sur la séance",
+  "detail": "SICABLE CI clôture à 2 520 FCFA le 2026-12-04  contre 2 685 FCFA la séance précédente (1 152 titres échangés).",
+  "time": "2026-12-04T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-NEIC-2026-12-04-c8b1b69217",
+  "type": "prix",
+  "ticker": "NEIC",
+  "title": "NEIC : -5,88 % sur la séance",
+  "detail": "NEI-CEDA CI clôture à 1 600 FCFA le 2026-12-04  contre 1 700 FCFA la séance précédente (360 titres échangés).",
+  "time": "2026-12-04T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SIVC-2026-12-04-a882575c0c",
+  "type": "prix",
+  "ticker": "SIVC",
+  "title": "SIVC : +7,19 % sur la séance",
+  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 490 FCFA le 2026-12-04  contre 1 390 FCFA la séance précédente (1 751 titres échangés).",
+  "time": "2026-12-04T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "prix-CFAC-2026-12-03-9632b86d8c",
   "type": "prix",
   "ticker": "CFAC",
@@ -490,116 +523,6 @@
   "title": "SIVC : -7,33 % sur la séance",
   "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 265 FCFA le 2026-11-30  contre 1 365 FCFA la séance précédente (2 423 titres échangés).",
   "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-ABJC-2026-11-27-6bfb234baa",
-  "type": "prix",
-  "ticker": "ABJC",
-  "title": "ABJC : -7,34 % sur la séance",
-  "detail": "SERVAIR ABIDJAN CI clôture à 2 400 FCFA le 2026-11-27  contre 2 590 FCFA la séance précédente (4 331 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-BOABF-2026-11-27-f03398c3ea",
-  "type": "prix",
-  "ticker": "BOABF",
-  "title": "BOABF : +7,5 % sur la séance",
-  "detail": "BANK OF AFRICA BF clôture à 7 310 FCFA le 2026-11-27  contre 6 800 FCFA la séance précédente (5 844 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-BOAN-2026-11-27-c1c55c245e",
-  "type": "prix",
-  "ticker": "BOAN",
-  "title": "BOAN : +5,27 % sur la séance",
-  "detail": "BANK OF AFRICA NG clôture à 4 495 FCFA le 2026-11-27  contre 4 270 FCFA la séance précédente (3 383 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-CFAC-2026-11-27-8480f94939",
-  "type": "prix",
-  "ticker": "CFAC",
-  "title": "CFAC : -5,17 % sur la séance",
-  "detail": "CFAO MOTORS CI clôture à 1 100 FCFA le 2026-11-27  contre 1 160 FCFA la séance précédente (1 991 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-CFAC-2026-11-27-f9339a4f81",
-  "type": "prix",
-  "ticker": "CFAC",
-  "title": "CFAC au plus bas 52 semaines",
-  "detail": "CFAO MOTORS CI clôture à 1 100 FCFA le 2026-11-27 — sous son plus bas des 52 dernières semaines (1 160 FCFA).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SAFC-2026-11-27-36da7b9f4b",
-  "type": "prix",
-  "ticker": "SAFC",
-  "title": "SAFC : +7,41 % sur la séance",
-  "detail": "SAFCA CI clôture à 3 115 FCFA le 2026-11-27  contre 2 900 FCFA la séance précédente (7 485 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SIBC-2026-11-27-ffb3f6fda9",
-  "type": "prix",
-  "ticker": "SIBC",
-  "title": "SIBC : -7,36 % sur la séance",
-  "detail": "SOCIETE IVOIRIENNE DE BANQUE clôture à 7 115 FCFA le 2026-11-27  contre 7 680 FCFA la séance précédente (11 064 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SNTS-2026-11-27-a380c1d1b8",
-  "type": "prix",
-  "ticker": "SNTS",
-  "title": "SNTS au plus bas 52 semaines",
-  "detail": "SONATEL SN clôture à 3 575 FCFA le 2026-11-27 — sous son plus bas des 52 dernières semaines (3 690 FCFA).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-TTLS-2026-11-27-4d510ed0e0",
-  "type": "prix",
-  "ticker": "TTLS",
-  "title": "TTLS : -5,29 % sur la séance",
-  "detail": "TOTALENERGIES MARKETING SN clôture à 3 315 FCFA le 2026-11-27  contre 3 500 FCFA la séance précédente (4 081 titres échangés).",
-  "time": "2026-11-27T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-UNLC-2026-11-26-54707a8e7d",
-  "type": "prix",
-  "ticker": "UNLC",
-  "title": "UNLC : -7,5 % sur la séance",
-  "detail": "UNILEVER CI clôture à 38 850 FCFA le 2026-11-26  contre 42 000 FCFA la séance précédente (21 titres échangés).",
-  "time": "2026-11-26T15:30:00+00:00",
   "severity": "warning",
   "active": true,
   "basis": "réel"
