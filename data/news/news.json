@@ -1,5 +1,45 @@
 [
  {
+  "title": "UEMOA : 1% d’inflation en moyenne, et pourtant tout augmente",
+  "link": "https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-09T16:20:59+00:00",
+  "summary": "Par Roland Boa, CEO, PERCEP GROUP En 2025, l’inflation a été nulle dans l’UEMOA, selon la BCEAO. Pour 2026, la banque centrale prévoit 1,1 % en moyenne annuelle. Pourtant, du marché d’Adawlato à celui de Treichville, le sentiment de vie chère ne recule pas. Se",
+  "tickers": [
+   "BOAC"
+  ]
+ },
+ {
+  "title": "BRVM : Orange CI dope un marché sans véritable direction",
+  "link": "https://www.sikafinance.com/marches/brvm-orange-ci-dope-un-marche-sans-veritable-direction_66255",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-09T15:32:23+00:00",
+  "summary": "La BRVM peine à trouver un véritable rythme de progression. Au terme de la séance de ce jeudi, les principaux indices ont évolué en ordre dispersé, d...",
+  "tickers": [
+   "ORAC"
+  ]
+ },
+ {
+  "title": "Easy Leasing : NSIA Banque Côte d’Ivoire et Rimco Motors prolongent leur campagne promotionnelle de fin d'année",
+  "link": "https://www.sikafinance.com/marches/easy-leasing-nsia-banque-cote-divoire-et-rimco-motors-prolongent-leur-campagne-promotionnelle-de-fin-d-annee_66246",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-09T12:11:51+00:00",
+  "summary": "Jusqu'au 23 décembre 2026, les clients peuvent bénéficier, sous réserve d'éligibilité, des conditions préférentielles de l'offre Easy Leasing, une so...",
+  "tickers": [
+   "NSBC"
+  ]
+ },
+ {
+  "title": "Banques : le bénéfice de BOA Mali bondit de 27 % à fin septembre 2026",
+  "link": "https://www.financialafrik.com/2026/12/09/banques-le-benefice-de-boa-mali-bondit-de-27-a-fin-septembre-2026/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-09T12:07:50+00:00",
+  "summary": "Bank of Africa (BOA) Mali, filiale du groupe bancaire marocain Bank of Africa (ex-BMCE Bank), a enregistré une progression de 27 % de son bénéfice net au terme des neuf premiers mois de l’exercice 2026. Cette performance repose sur une hausse des revenus banca",
+  "tickers": [
+   "BOAC"
+  ]
+ },
+ {
   "title": "BRVM : Solibra soutient à un marché en quête d'élan",
   "link": "https://www.sikafinance.com/marches/brvm-solibra-soutient-a-un-marche-en-quete-d-elan_66226",
   "source": "Sika Finance",
@@ -1161,46 +1201,6 @@
   "summary": "Le groupe Orange Côte d'Ivoire confirme sa solide dynamique de croissance, avec un résultat net consolidé de 141 milliards FCFA à fin septembre...",
   "tickers": [
    "ORAC"
-  ]
- },
- {
-  "title": "La quotidienne des marchés financiers africains : Dangote clôture son offre, Ecobank fait parler",
-  "link": "https://www.financialafrik.com/2026/10/28/la-quotidienne-des-marches-financiers-africains-dangote-cloture-son-offre-ecobank-fait-parler/",
-  "source": "Financial Afrik",
-  "publishedAt": "2026-10-28T17:05:21+00:00",
-  "summary": "Ce contenu est réservé aux membres. Visitez le site et connectez-vous ou bien adhérez pour le lire. Lire la suite»",
-  "tickers": [
-   "ETIT"
-  ]
- },
- {
-  "title": "Ecobank franchit les 2 milliards de dollars de revenus en dépit du boulet Nigérian et du recul de l’UEMOA",
-  "link": "https://www.financialafrik.com/2026/10/28/ecobank-franchit-les-2-milliards-de-dollars-de-revenus-en-depit-du-boulet-nigerian-et-du-recul-de-luemoa/",
-  "source": "Financial Afrik",
-  "publishedAt": "2026-10-28T16:30:57+00:00",
-  "summary": "Ce contenu est réservé aux membres. Visitez le site et connectez-vous ou bien adhérez pour le lire. Lire la suite»",
-  "tickers": [
-   "ETIT"
-  ]
- },
- {
-  "title": "PALMCI : Le bénéfice recule de 12% à fin septembre 2026, malgré un redressement au 3ème trimestre",
-  "link": "https://www.sikafinance.com/premium/palmci-le-benefice-recule-de-12-a-fin-septembre-2026-malgre-un-redressement-au-3eme-trimestre_65323",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-28T16:09:05+00:00",
-  "summary": "PALMCI affiche un résultat net en baisse à fin septembre 2026, pénalisé par un début d'année difficile et la hausse des coûts d'approvisionneme...",
-  "tickers": [
-   "PALC"
-  ]
- },
- {
-  "title": "BRVM : Sonatel capte un volume historique de 10 milliards FCFA dans un marché hésitant",
-  "link": "https://www.sikafinance.com/marches/brvm-sonatel-capte-un-volume-historique-de-10-milliards-fcfa-dans-un-marche-hesitant_65321",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-28T15:41:54+00:00",
-  "summary": "La BRVM prolonge son mouvement de baisse. Les trois principaux indices terminent dans le rouge : le BRVM-Composite recule de 0,70 % à 528,34 points,...",
-  "tickers": [
-   "SNTS"
   ]
  }
 ]
