@@ -1,5 +1,12 @@
 [
  {
+  "ticker": "BOAM",
+  "title": "Rapport dactivites — 3e trimestre 2026",
+  "type": "Résultats",
+  "date": "2026-12-07",
+  "url": "https://www.brvm.org/sites/default/files/20261207_-_rapport_dactivites_-_3e_trimestre_2026_-_boa_ml.pdf"
+ },
+ {
   "ticker": "NTLC",
   "title": "Attestation des commissaires aux comptes sur le rapport dactivites — 1er semestre 2026",
   "type": "Résultats",
@@ -5654,13 +5661,6 @@
   "type": "États financiers",
   "date": "2022-10-27",
   "url": "https://www.brvm.org/sites/default/files/20221027_-_etats_financiers_certifies_-_1er_semestre_2022_-_boa_ci_0.pdf"
- },
- {
-  "ticker": "BOAM",
-  "title": "Rapport dactivite — 3eme trimestre 2022",
-  "type": "Communiqué",
-  "date": "2022-10-27",
-  "url": "https://www.brvm.org/sites/default/files/20221027_-_rapport_dactivite_-_3eme_trimestre_2022_-_boa_mali.pdf"
  },
  {
   "ticker": "ORGT",
