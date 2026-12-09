@@ -1,5 +1,49 @@
 [
  {
+  "id": "prix-BNBC-2026-12-07-b62dc62be5",
+  "type": "prix",
+  "ticker": "BNBC",
+  "title": "BNBC : -6,38 % sur la séance",
+  "detail": "BERNABE CI clôture à 1 760 FCFA le 2026-12-07  contre 1 880 FCFA la séance précédente (351 titres échangés).",
+  "time": "2026-12-07T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-ORGT-2026-12-07-a44e567649",
+  "type": "prix",
+  "ticker": "ORGT",
+  "title": "ORGT : +7,46 % sur la séance",
+  "detail": "ORAGROUP TOGO clôture à 2 665 FCFA le 2026-12-07  contre 2 480 FCFA la séance précédente (2 969 titres échangés).",
+  "time": "2026-12-07T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-TTLS-2026-12-07-2e74520f51",
+  "type": "volume",
+  "ticker": "TTLS",
+  "title": "Volume inhabituel sur TTLS",
+  "detail": "28 658 titres TOTALENERGIES MARKETING SN échangés le 2026-12-07  soit 7.0× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-07T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-UNLC-2026-12-07-0aaa010434",
+  "type": "prix",
+  "ticker": "UNLC",
+  "title": "UNLC : +7,5 % sur la séance",
+  "detail": "UNILEVER CI clôture à 43 000 FCFA le 2026-12-07  contre 40 000 FCFA la séance précédente (6 titres échangés).",
+  "time": "2026-12-07T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "document-BOAM-2026-12-07-d98d5917c8",
   "type": "document",
   "ticker": "BOAM",
@@ -415,127 +459,6 @@
   "detail": "SITAB CI clôture à 21 500 FCFA le 2026-12-01  contre 20 200 FCFA la séance précédente (1 216 titres échangés).",
   "time": "2026-12-01T15:30:00+00:00",
   "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-ABJC-2026-11-30-519bb125e4",
-  "type": "prix",
-  "ticker": "ABJC",
-  "title": "ABJC : +6,04 % sur la séance",
-  "detail": "SERVAIR ABIDJAN CI clôture à 2 545 FCFA le 2026-11-30  contre 2 400 FCFA la séance précédente (491 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-BOAM-2026-11-30-2dda41d6cb",
-  "type": "prix",
-  "ticker": "BOAM",
-  "title": "BOAM : +5,67 % sur la séance",
-  "detail": "BANK OF AFRICA ML clôture à 5 500 FCFA le 2026-11-30  contre 5 205 FCFA la séance précédente (4 753 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-CBIBF-2026-11-30-9088d790bd",
-  "type": "prix",
-  "ticker": "CBIBF",
-  "title": "CBIBF : +7,5 % sur la séance",
-  "detail": "CORIS BANK INTERNATIONAL clôture à 25 800 FCFA le 2026-11-30  contre 24 000 FCFA la séance précédente (627 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-CFAC-2026-11-30-79d818a234",
-  "type": "prix",
-  "ticker": "CFAC",
-  "title": "CFAC : +5,45 % sur la séance",
-  "detail": "CFAO MOTORS CI clôture à 1 160 FCFA le 2026-11-30  contre 1 100 FCFA la séance précédente (779 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-ECOC-2026-11-30-11310dc94c",
-  "type": "prix",
-  "ticker": "ECOC",
-  "title": "ECOC au plus bas 52 semaines",
-  "detail": "ECOBANK COTE D''IVOIRE clôture à 13 700 FCFA le 2026-11-30 — sous son plus bas des 52 dernières semaines (13 900 FCFA).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-NEIC-2026-11-30-27db389da2",
-  "type": "prix",
-  "ticker": "NEIC",
-  "title": "NEIC : -6,46 % sur la séance",
-  "detail": "NEI-CEDA CI clôture à 1 665 FCFA le 2026-11-30  contre 1 780 FCFA la séance précédente (498 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-NSBC-2026-11-30-345cc2eeba",
-  "type": "prix",
-  "ticker": "NSBC",
-  "title": "NSBC : -6,22 % sur la séance",
-  "detail": "NSIA BANQUE COTE D'IVOIRE clôture à 15 000 FCFA le 2026-11-30  contre 15 995 FCFA la séance précédente (5 199 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-ONTBF-2026-11-30-152fda5b3d",
-  "type": "prix",
-  "ticker": "ONTBF",
-  "title": "ONTBF : -5,08 % sur la séance",
-  "detail": "ONATEL BF clôture à 2 800 FCFA le 2026-11-30  contre 2 950 FCFA la séance précédente (49 342 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "volume-ONTBF-2026-11-30-2d9b3d6d65",
-  "type": "volume",
-  "ticker": "ONTBF",
-  "title": "Volume inhabituel sur ONTBF",
-  "detail": "49 342 titres ONATEL BF échangés le 2026-11-30  soit 12.5× la moyenne des 30 séances précédentes.",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SAFC-2026-11-30-a65b544b0c",
-  "type": "prix",
-  "ticker": "SAFC",
-  "title": "SAFC : +5,94 % sur la séance",
-  "detail": "SAFCA CI clôture à 3 300 FCFA le 2026-11-30  contre 3 115 FCFA la séance précédente (1 738 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SIVC-2026-11-30-7a26d0ca5d",
-  "type": "prix",
-  "ticker": "SIVC",
-  "title": "SIVC : -7,33 % sur la séance",
-  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 265 FCFA le 2026-11-30  contre 1 365 FCFA la séance précédente (2 423 titres échangés).",
-  "time": "2026-11-30T15:30:00+00:00",
-  "severity": "warning",
   "active": true,
   "basis": "réel"
  },

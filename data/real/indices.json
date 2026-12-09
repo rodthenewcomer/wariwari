@@ -2,12 +2,11 @@
   {
     "code": "BRVMC",
     "name": "BRVM Composite",
-    "asOfDate": "2026-12-04",
-    "level": 488.53,
-    "dayChangePct": 0.6,
-    "ytdChangePct": 41.82,
+    "asOfDate": "2026-12-07",
+    "level": 485.85,
+    "dayChangePct": -0.55,
+    "ytdChangePct": 41.04,
     "spark": [
-      555.48,
       555.9,
       552.96,
       549.56,
@@ -66,18 +65,18 @@
       468.75,
       480.43,
       485.62,
-      488.53
+      488.53,
+      485.85
     ]
   },
   {
     "code": "BRVM30",
     "name": "BRVM 30",
-    "asOfDate": "2026-12-04",
-    "level": 237.07,
-    "dayChangePct": 0.49,
-    "ytdChangePct": 43.4,
+    "asOfDate": "2026-12-07",
+    "level": 235.42,
+    "dayChangePct": -0.7,
+    "ytdChangePct": 42.4,
     "spark": [
-      269.06,
       268.98,
       267.83,
       266.39,
@@ -136,18 +135,18 @@
       227.07,
       232.79,
       235.92,
-      237.07
+      237.07,
+      235.42
     ]
   },
   {
     "code": "BRVMPRES",
     "name": "BRVM Prestige",
-    "asOfDate": "2026-12-04",
-    "level": 182.95,
-    "dayChangePct": 0.7,
-    "ytdChangePct": 27.51,
+    "asOfDate": "2026-12-07",
+    "level": 181.98,
+    "dayChangePct": -0.53,
+    "ytdChangePct": 26.83,
     "spark": [
-      201.81,
       202.03,
       200.55,
       200.56,
@@ -206,7 +205,8 @@
       176.48,
       179.63,
       181.67,
-      182.95
+      182.95,
+      181.98
     ]
   }
 ]
