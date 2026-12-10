@@ -1,5 +1,25 @@
 [
  {
+  "title": "BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%",
+  "link": "https://www.financialafrik.com/2026/12/10/brvm-le-benefice-de-la-societe-bernabe-cote-divoire-fait-un-bond-de-189/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-10T07:17:34+00:00",
+  "summary": "Au terme du troisième trimestre 2026, le bénéfice de la société Bernabé Côte d’Ivoire, spécialisée dans la distribution des produits de quincaillerie, a fait un bond de 189% comparé à la même période de l’exercice 2025, ont annoncé les dirigeants de cette entr",
+  "tickers": [
+   "BNBC"
+  ]
+ },
+ {
+  "title": "Oragroup : Sidi Mohamed Kagnassi aux portes d’un empire bancaire de 4 143 milliards de FCFA",
+  "link": "https://www.financialafrik.com/2026/12/09/oragroup-sidi-mohamed-kagnassi-aux-portes-dun-empire-bancaire-de-4-143-milliards-de-fcfa/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-09T23:11:48+00:00",
+  "summary": "Après les tentatives infructueuses de l’IPS-CGRAE et du groupe Vista, le conglomérat ivoirien Optimus Holding de la famille Kagnassi se positionne pour reprendre les 47,2 % du capital d’Oragroup détenus par Emerging Capital Partners (ECP). L’opération, soumise",
+  "tickers": [
+   "ORGT"
+  ]
+ },
+ {
   "title": "UEMOA : 1% d’inflation en moyenne, et pourtant tout augmente",
   "link": "https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/",
   "source": "Financial Afrik",
@@ -1181,26 +1201,6 @@
   "summary": "La Loterie Nationale du Bénin affiche des résultats en nette progression au terme des neuf premiers mois de 2026. Si la croissance des ventes s...",
   "tickers": [
    "LNBB"
-  ]
- },
- {
-  "title": "Le groupe Ecobank affiche 292 milliards FCFA de bénéfice au 30 septembre 2026",
-  "link": "https://www.sikafinance.com/premium/le-groupe-ecobank-affiche-292-milliards-fcfa-de-benefice-au-30-septembre-2026_65340",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-29T09:35:36+00:00",
-  "summary": "Ecobank Transnational Incorporated (ETI) affiche des résultats en progression au terme des neuf premiers mois de 2026. La croissance des revenus et l...",
-  "tickers": [
-   "ETIT"
-  ]
- },
- {
-  "title": "Le bénéfice d’Orange CI progresse de 18% à 141 milliards FCFA à fin septembre 2026",
-  "link": "https://www.sikafinance.com/marches/le-benefice-dorange-ci-progresse-de-18-a-141-milliards-fcfa-a-fin-septembre-2026_65335",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-29T08:28:38+00:00",
-  "summary": "Le groupe Orange Côte d'Ivoire confirme sa solide dynamique de croissance, avec un résultat net consolidé de 141 milliards FCFA à fin septembre...",
-  "tickers": [
-   "ORAC"
   ]
  }
 ]
