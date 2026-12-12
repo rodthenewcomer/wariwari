@@ -1,5 +1,38 @@
 [
  {
+  "id": "prix-ABJC-2026-12-11-41b5e3fd8f",
+  "type": "prix",
+  "ticker": "ABJC",
+  "title": "ABJC : +7,29 % sur la séance",
+  "detail": "SERVAIR ABIDJAN CI clôture à 2 575 FCFA le 2026-12-11  contre 2 590 FCFA la séance précédente (556 titres échangés).",
+  "time": "2026-12-11T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-ECOC-2026-12-11-701ef8ae49",
+  "type": "volume",
+  "ticker": "ECOC",
+  "title": "Volume inhabituel sur ECOC",
+  "detail": "10 764 titres ECOBANK COTE D''IVOIRE échangés le 2026-12-11  soit 4.1× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-11T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SDCC-2026-12-11-64ab72f5cd",
+  "type": "prix",
+  "ticker": "SDCC",
+  "title": "SDCC : -7,46 % sur la séance",
+  "detail": "SODE CI clôture à 10 360 FCFA le 2026-12-11  contre 10 450 FCFA la séance précédente (623 titres échangés).",
+  "time": "2026-12-11T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "volume-BOAS-2026-12-09-3042284d39",
   "type": "volume",
   "ticker": "BOAS",
@@ -199,61 +232,6 @@
   "basis": "réel"
  },
  {
-  "id": "prix-CFAC-2026-12-03-9632b86d8c",
-  "type": "prix",
-  "ticker": "CFAC",
-  "title": "CFAC : +5,75 % sur la séance",
-  "detail": "CFAO MOTORS CI clôture à 1 195 FCFA le 2026-12-03  contre 1 130 FCFA la séance précédente (4 673 titres échangés).",
-  "time": "2026-12-03T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "volume-ECOC-2026-12-03-701ef8ae49",
-  "type": "volume",
-  "ticker": "ECOC",
-  "title": "Volume inhabituel sur ECOC",
-  "detail": "6 579 titres ECOBANK COTE D''IVOIRE échangés le 2026-12-03  soit 3.1× la moyenne des 30 séances précédentes.",
-  "time": "2026-12-03T15:30:00+00:00",
-  "severity": "info",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-NTLC-2026-12-03-a9088c5da0",
-  "type": "prix",
-  "ticker": "NTLC",
-  "title": "NTLC : -5,94 % sur la séance",
-  "detail": "NESTLE CI clôture à 12 040 FCFA le 2026-12-03  contre 12 800 FCFA la séance précédente (950 titres échangés).",
-  "time": "2026-12-03T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SIVC-2026-12-03-ea99ae5292",
-  "type": "prix",
-  "ticker": "SIVC",
-  "title": "SIVC : +5,7 % sur la séance",
-  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 390 FCFA le 2026-12-03  contre 1 315 FCFA la séance précédente (3 095 titres échangés).",
-  "time": "2026-12-03T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-STAC-2026-12-03-02af33c2f6",
-  "type": "prix",
-  "ticker": "STAC",
-  "title": "STAC : +6,24 % sur la séance",
-  "detail": "SETAO CI clôture à 2 300 FCFA le 2026-12-03  contre 2 165 FCFA la séance précédente (313 titres échangés).",
-  "time": "2026-12-03T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
   "id": "document-NTLC-2026-11-25-9be4310560",
   "type": "document",
   "ticker": "NTLC",
@@ -288,17 +266,5 @@
   "active": true,
   "basis": "réel",
   "sourceUrl": "https://www.brvm.org/sites/default/files/20261112_-_rapport_dactivites_-_3e_trimestre_2026_-_oragroup_tg.pdf"
- },
- {
-  "id": "document-BICB-2026-11-10-20e983f016",
-  "type": "document",
-  "ticker": "BICB",
-  "title": "BICB : nouvelle publication financière",
-  "detail": "BIIC BN a publié « Rapport dactivites — 3e trimestre 2026 » le 2026-11-10. Source officielle à consulter avant toute décision.",
-  "time": "2026-11-10T09:05:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel",
-  "sourceUrl": "https://www.brvm.org/sites/default/files/20261110_-_rapport_dactivites_-_3e_trimestre_2026_-_biic_bn.pdf"
  }
 ]
