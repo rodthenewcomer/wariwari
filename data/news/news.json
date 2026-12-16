@@ -1,5 +1,16 @@
 [
  {
+  "title": "BRVM : Vivo Energy et SODECI signent les meilleures performances d'une séance contrastée",
+  "link": "https://www.sikafinance.com/marches/brvm-vivo-energy-et-sodeci-signent-les-meilleures-performances-d-une-seance-contrastee_66376",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-15T15:13:05+00:00",
+  "summary": "La BRVM poursuit son avancée, mais la séance se distingue surtout par une évolution moins concentrée de l'activité boursière. Le BRVM-Composite gagne...",
+  "tickers": [
+   "SHEC",
+   "SDCC"
+  ]
+ },
+ {
   "title": "Bloomfield maintient les notes ‘’A+’’ et ‘’A1−‘’ de la Loterie nationale du Bénin, portée par une trésorerie solide",
   "link": "https://www.sikafinance.com/marches/bloomfield-maintient-les-notes-a-et-a1−-de-la-loterie-nationale-du-benin-portee-par-une-tresorerie-solide_66351",
   "source": "Sika Finance",
@@ -1192,16 +1203,6 @@
   "tickers": [
    "ECOC",
    "ETIT"
-  ]
- },
- {
-  "title": "BRVM : Sonatel impulse le rebond du marché avec 200 milliards FCFA de capitalisation gagnés",
-  "link": "https://www.sikafinance.com/marches/brvm-sonatel-impulse-le-rebond-du-marche-avec-200-milliards-fcfa-de-capitalisation-gagnes_65379",
-  "source": "Sika Finance",
-  "publishedAt": "2026-10-30T14:28:49+00:00",
-  "summary": "La BRVM retrouve des couleurs au terme de la séance, portée par une progression simultanée de ses trois principaux indices. Le BRVM-Composite gagne 1...",
-  "tickers": [
-   "SNTS"
   ]
  }
 ]
