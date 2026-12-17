@@ -1,5 +1,37 @@
 [
  {
+  "title": "Banquiers des États de l’UEMOA : qui finance qui ?",
+  "link": "https://www.financialafrik.com/2026/12/17/banquiers-des-etats-de-luemoa-qui-finance-qui/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-17T08:08:59+00:00",
+  "summary": "Ecobank, Coris Bank et Orabank occupent une position centrale dans les circuits de financement des huit États de l’Union économique et monétaire ouest-africaine (UEMOA). Le classement 2025 des spécialistes en valeurs du Trésor (SVT), croisé avec les dernières ",
+  "tickers": [
+   "ETIT",
+   "CBIBF"
+  ]
+ },
+ {
+  "title": "Burkina Faso : sur UMOA-Titres, Ouagadougou lève 92 % de son dernier emprunt sur son marché domestique",
+  "link": "https://www.financialafrik.com/2026/12/17/burkina-faso-sur-umoa-titres-ouagadougou-leve-92-de-son-dernier-emprunt-sur-son-marche-domestique/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-17T07:59:16+00:00",
+  "summary": "Le Trésor burkinabè, dont Coris Bank International et Ecobank Burkina sont les deux premiers spécialistes en valeurs du Trésor (SVT) au classement 2025, a mobilisé 30 milliards de FCFA (51 millions de dollars) le 16 décembre 2026. La place financière burkinabè",
+  "tickers": [
+   "ETIT",
+   "CBIBF"
+  ]
+ },
+ {
+  "title": "Côte d’Ivoire : la filiale de Hachette Livre NEI-CEDA à l’épreuve de la réforme du livre scolaire",
+  "link": "https://www.financialafrik.com/2026/12/17/cote-divoire-la-filiale-de-hachette-livre-nei-ceda-a-lepreuve-de-la-reforme-du-livre-scolaire/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-17T07:19:04+00:00",
+  "summary": "Contrôlée à hauteur de 70 % par le groupe français Hachette Livre, la maison d’édition ivoirienne NEI-CEDA accuse une chute de 94 % de son bénéfice net à fin septembre 2026. Derrière l’effet comptable d’une reprise de provision intervenue en 2025, le changemen",
+  "tickers": [
+   "NEIC"
+  ]
+ },
+ {
   "title": "BRVM : Tractafric Motors CI résiste à la baisse généralisée du marché",
   "link": "https://www.sikafinance.com/marches/brvm-tractafric-motors-ci-resiste-a-la-baisse-generalisee-du-marche_66409",
   "source": "Sika Finance",
@@ -1172,36 +1204,6 @@
   "summary": "La BRVM ouvre la semaine sous pression. Ses trois principaux indices accusent un repli marqué : le BRVM-Composite perd 1,76 % à 525,30 points, le BRV...",
   "tickers": [
    "SMBC"
-  ]
- },
- {
-  "title": "Journées de l'expérience client en Afrique francophone : NSIA Banque Côte d'Ivoire partage sa vision",
-  "link": "https://www.sikafinance.com/marches/journees-de-l-experience-client-en-afrique-francophone-nsia-banque-cote-d-ivoire-partage-sa-vision_65426",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-02T14:15:34+00:00",
-  "summary": "NSIA Banque Côte d'Ivoire a pris part à la 8ᵉ édition des Journées de l'Expérience Client en Afrique Francophone (JCXAF), organisées les 22 et...",
-  "tickers": [
-   "NSBC"
-  ]
- },
- {
-  "title": "SMB CI : Hausse de 57% du résultat net au 30 septembre 2026",
-  "link": "https://www.sikafinance.com/premium/smb-ci-hausse-de-57-du-resultat-net-au-30-septembre-2026_65422",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-02T12:04:17+00:00",
-  "summary": "La Société Multinationale de Bitumes (SMB CI) voit son résultat net nettement progresser à fin septembre 2026, après un premier trimestre pénal...",
-  "tickers": [
-   "SMBC"
-  ]
- },
- {
-  "title": "NSIA Banque CI réalise un bénéfice de 18 milliards FCFA à fin septembre 2026 sur fond d'une gestion de bilan volontariste",
-  "link": "https://www.sikafinance.com/marches/nsia-banque-ci-realise-un-benefice-de-18-milliards-fcfa-a-fin-septembre-2026-sur-fond-d-une-gestion-de-bilan-volontariste_65420",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-02T10:58:40+00:00",
-  "summary": "Le neuvième mois de l'exercice 2026 marque un coup d'arrêt pour NSIA Banque Côte d'Ivoire. L'établissement, qui avait affiché une croissance bi...",
-  "tickers": [
-   "NSBC"
   ]
  }
 ]
