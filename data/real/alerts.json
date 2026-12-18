@@ -1,5 +1,17 @@
 [
  {
+  "id": "document-SLBC-2026-12-15-ae27c68023",
+  "type": "document",
+  "ticker": "SLBC",
+  "title": "SLBC : nouvelle publication financière",
+  "detail": "SOLIBRA CI a publié « Rapport dactivites — 3e trimestre 2026 » le 2026-12-15. Source officielle à consulter avant toute décision.",
+  "time": "2026-12-15T09:05:00+00:00",
+  "severity": "critical",
+  "active": true,
+  "basis": "réel",
+  "sourceUrl": "https://www.brvm.org/sites/default/files/20261215_-_rapport_dactivites_-_3e_trimestre_2026_-_solibra_ci.pdf"
+ },
+ {
   "id": "prix-BICC-2026-12-14-d5e245edfc",
   "type": "prix",
   "ticker": "BICC",
@@ -226,7 +238,7 @@
   "title": "BOAM : nouvelle publication financière",
   "detail": "BANK OF AFRICA ML a publié « Rapport dactivites — 3e trimestre 2026 » le 2026-12-07. Source officielle à consulter avant toute décision.",
   "time": "2026-12-07T09:05:00+00:00",
-  "severity": "critical",
+  "severity": "warning",
   "active": true,
   "basis": "réel",
   "sourceUrl": "https://www.brvm.org/sites/default/files/20261207_-_rapport_dactivites_-_3e_trimestre_2026_-_boa_ml.pdf"

@@ -1,5 +1,12 @@
 [
  {
+  "ticker": "SLBC",
+  "title": "Rapport dactivites — 3e trimestre 2026",
+  "type": "Résultats",
+  "date": "2026-12-15",
+  "url": "https://www.brvm.org/sites/default/files/20261215_-_rapport_dactivites_-_3e_trimestre_2026_-_solibra_ci.pdf"
+ },
+ {
   "ticker": "BOAM",
   "title": "Rapport dactivites — 3e trimestre 2026",
   "type": "Résultats",
@@ -6235,13 +6242,6 @@
   "type": "Résultats",
   "date": "2019-05-02",
   "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_unilever_ci.pdf"
- },
- {
-  "ticker": "SLBC",
-  "title": "Etats financiers exercice 2018",
-  "type": "États financiers",
-  "date": "2019-04-05",
-  "url": "https://www.brvm.org/sites/default/files/20190405_-_etats_financiers_exercice_2018_-_solibra_ci.pdf"
  },
  {
   "ticker": "UNLC",
