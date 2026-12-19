@@ -1,5 +1,16 @@
 [
  {
+  "title": "Dette sénégalaise : les banquiers de Dakar et le poids prépondérant d’Abidjan",
+  "link": "https://www.financialafrik.com/2026/12/19/dette-senegalaise-les-banquiers-de-dakar-et-le-poids-preponderant-dabidjan/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-19T12:57:03+00:00",
+  "summary": "Alors que le Sénégal emprunte désormais à plus de 8 % sur le marché régional des titres publics, la cartographie de ses créanciers révèle le poids prépondérant de la place financière ivoirienne. Ecobank, Attijariwafa Bank, Bank of Africa et Coris figurent parm",
+  "tickers": [
+   "ETIT",
+   "BOAC"
+  ]
+ },
+ {
   "title": "BRVM : Sonatel en première ligne d'un rebond étroit sur la cote",
   "link": "https://www.sikafinance.com/marches/brvm-sonatel-en-premiere-ligne-d-un-rebond-etroit-sur-la-cote_66454",
   "source": "Sika Finance",
@@ -1194,16 +1205,6 @@
   "summary": "Le troisième trimestre 2026 marque une étape particulièrement remarquable dans le développement de la Société africaine de crédit automobile (SAFCA),...",
   "tickers": [
    "SAFC"
-  ]
- },
- {
-  "title": "Coris Bank International BF : Le bénéfice progresse de 18% à 62 milliards FCFA à fin septembre 2026",
-  "link": "https://www.sikafinance.com/marches/coris-bank-international-bf-le-benefice-progresse-de-18-a-62-milliards-fcfa-a-fin-septembre-2026_65442",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-03T06:22:09+00:00",
-  "summary": "Coris Bank International Burkina Faso poursuit sa trajectoire de croissance à fin septembre 2026. La banque consolide ses performances, portée par le...",
-  "tickers": [
-   "CBIBF"
   ]
  }
 ]
