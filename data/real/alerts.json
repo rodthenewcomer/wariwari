@@ -1,5 +1,38 @@
 [
  {
+  "id": "prix-LNBB-2026-12-21-8ef758b2a7",
+  "type": "prix",
+  "ticker": "LNBB",
+  "title": "LNBB au plus bas 52 semaines",
+  "detail": "LOTERIE NATIONALE DU BENIN clôture à 3 505 FCFA le 2026-12-21 — sous son plus bas des 52 dernières semaines (3 650 FCFA).",
+  "time": "2026-12-21T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SDSC-2026-12-21-ce17b80dad",
+  "type": "prix",
+  "ticker": "SDSC",
+  "title": "SDSC : +6,22 % sur la séance",
+  "detail": "AFRICA GLOBAL LOGISTICS CI clôture à 2 135 FCFA le 2026-12-21  contre 2 010 FCFA la séance précédente (4 237 titres échangés).",
+  "time": "2026-12-21T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SIVC-2026-12-21-c0a2ba75d7",
+  "type": "prix",
+  "ticker": "SIVC",
+  "title": "SIVC : -5,72 % sur la séance",
+  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 400 FCFA le 2026-12-21  contre 1 485 FCFA la séance précédente (1 141 titres échangés).",
+  "time": "2026-12-21T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "volume-BICB-2026-12-18-658d652235",
   "type": "volume",
   "ticker": "BICB",
@@ -205,17 +238,6 @@
   "detail": "16 366 titres CIE CI échangés le 2026-12-17  soit 3.0× la moyenne des 30 séances précédentes.",
   "time": "2026-12-17T15:30:00+00:00",
   "severity": "info",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-LNBB-2026-12-17-8ef758b2a7",
-  "type": "prix",
-  "ticker": "LNBB",
-  "title": "LNBB au plus bas 52 semaines",
-  "detail": "LOTERIE NATIONALE DU BENIN clôture à 3 650 FCFA le 2026-12-17 — sous son plus bas des 52 dernières semaines (3 655 FCFA).",
-  "time": "2026-12-17T15:30:00+00:00",
-  "severity": "warning",
   "active": true,
   "basis": "réel"
  },
@@ -428,39 +450,6 @@
   "active": true,
   "basis": "réel",
   "sourceUrl": "https://www.brvm.org/sites/default/files/20261215_-_rapport_dactivites_-_3e_trimestre_2026_-_solibra_ci.pdf"
- },
- {
-  "id": "prix-BICC-2026-12-14-d5e245edfc",
-  "type": "prix",
-  "ticker": "BICC",
-  "title": "BICC : -6,15 % sur la séance",
-  "detail": "BICI CI clôture à 28 150 FCFA le 2026-12-14  contre 29 995 FCFA la séance précédente (607 titres échangés).",
-  "time": "2026-12-14T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-BNBC-2026-12-14-5d8f35a3fc",
-  "type": "prix",
-  "ticker": "BNBC",
-  "title": "BNBC : -5,32 % sur la séance",
-  "detail": "BERNABE CI clôture à 1 780 FCFA le 2026-12-14  contre 1 880 FCFA la séance précédente (247 titres échangés).",
-  "time": "2026-12-14T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SHEC-2026-12-14-d340abdbb9",
-  "type": "prix",
-  "ticker": "SHEC",
-  "title": "SHEC : -6,8 % sur la séance",
-  "detail": "VIVO ENERGY CI clôture à 1 850 FCFA le 2026-12-14  contre 1 985 FCFA la séance précédente (3 522 titres échangés).",
-  "time": "2026-12-14T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
  },
  {
   "id": "document-BOAM-2026-12-07-d98d5917c8",
