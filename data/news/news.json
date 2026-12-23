@@ -1,5 +1,16 @@
 [
  {
+  "title": "BRVM : Une séance quasi stable, Bernabé CI et Erium CI se distinguent",
+  "link": "https://www.sikafinance.com/marches/brvm-une-seance-quasi-stable-bernabe-ci-et-erium-ci-se-distinguent_66533",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-23T15:11:17+00:00",
+  "summary": "La BRVM a clôturé la séance sur un équilibre mesuré, sans véritable impulsion directionnelle. Les indices ont évolué en ordre serré, le BRVM-Co...",
+  "tickers": [
+   "SIVC",
+   "BNBC"
+  ]
+ },
+ {
   "title": "Cameroun : les crédits courts d’Ecobank bondissent de 75% en novembre 2026",
   "link": "https://www.financialafrik.com/2026/12/22/cameroun-les-credits-courts-decobank-bondissent-de-75-en-novembre-2026/",
   "source": "Financial Afrik",
@@ -1196,16 +1207,6 @@
   "summary": "À l'occasion des Journées de l'Ordre National des Pharmaciens de Côte d'Ivoire (JNOPCI) 2026, organisées les 15 et 16 octobre à Abidjan,...",
   "tickers": [
    "NSBC"
-  ]
- },
- {
-  "title": "BRVM : SMB garde le vent en poupe et signe un nouveau bond de 7,49 %",
-  "link": "https://www.sikafinance.com/marches/brvm-smb-garde-le-vent-en-poupe-et-signe-un-nouveau-bond-de-7-49-_65470",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-03T16:03:47+00:00",
-  "summary": "La BRVM termine la séance sur une note positive. Ses trois principaux indices progressent, avec un BRVM-Composite en hausse de 0,78 % à 529,41 points...",
-  "tickers": [
-   "SMBC"
   ]
  }
 ]
