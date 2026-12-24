@@ -1,6 +1,21 @@
 {
   "avis": [
     {
+      "title": "Avis : Calendrier de cotation 2027",
+      "date": "2026-12-22",
+      "pdf": "https://www.brvm.org/sites/default/files/20261221-_avis_ndeg369_-_calendrier_de_cotation_2027.pdf"
+    },
+    {
+      "title": "Avis : Horaires de cotation du 24 décembre 2026",
+      "date": "2026-12-21",
+      "pdf": "https://www.brvm.org/sites/default/files/20261221_-_avis_ndeg368_brvmdg_-_horaires_de_cotation_du_24_decembre_2026.pdf"
+    },
+    {
+      "title": "AVIS : Rappel, Vendredi 25 décembre 2026, jour férié",
+      "date": "2026-12-21",
+      "pdf": "https://www.brvm.org/sites/default/files/20261221-_avis_ndeg367_brvmdg_-_rappel_jour_ferie_-_fete_de_noel.pdf"
+    },
+    {
       "title": "Résultat de première cotation : TPBF 6,60 % 2026-2031, TPBF 6,75 % 2026-2033 et TPBF 7,00 % 2026-2036",
       "date": "2026-12-18",
       "pdf": "https://www.brvm.org/sites/default/files/20261215_-_avis_ndeg359_brvmdg_-_resultats_de_premiere_cotation_-_tpbf_660_2026-2031_tpbf.o28_tpbf_675_2026-2033_tpbf.o29_et_tpbf_700_2026-2036_tpbf.o30.pdf"
@@ -134,21 +149,6 @@
       "title": "SAPH CI : Avis de nomination",
       "date": "2026-09-22",
       "pdf": "https://www.brvm.org/sites/default/files/20260921_-_avis_de_nomination_-_saph_ci.pdf"
-    },
-    {
-      "title": "SUCRIVOIRE S.A. : Levée de suspension de la cotation",
-      "date": "2026-09-22",
-      "pdf": "https://www.brvm.org/sites/default/files/20260921_-_avis_ndeg276_brvmdg_-_levee_de_la_suspension_sucrivoire_s.a.pdf"
-    },
-    {
-      "title": "Avis : Transactions sur dossier",
-      "date": "2026-09-18",
-      "pdf": "https://www.brvm.org/sites/default/files/20260918_-_avis_ndeg275_brvmdg_-_transactions_sur_dossier.pdf"
-    },
-    {
-      "title": "Emprunts obligataires \" TPCI 5,45 % 2026-2031 \" et \" TPCI 5,70 % 2026-2033 \" : Première cotation",
-      "date": "2026-09-18",
-      "pdf": "https://www.brvm.org/sites/default/files/20260917_-_avis_ndeg271_brvmdg_-_premiere_cotation_-_tpci_545_2026-2031_tpci.o103_-_tpci_570_2026-2033_tpci.o104.pdf"
     }
   ],
   "operations": [
