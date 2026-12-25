@@ -1,5 +1,25 @@
 [
  {
+  "title": "Côte d’Ivoire : Bloomfield confirme la note AA- de NSIA Banque",
+  "link": "https://www.financialafrik.com/2026/12/25/cote-divoire-bloomfield-confirme-note-aa-nsia-banque/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-25T11:08:39+00:00",
+  "summary": "Bloomfield maintient les notes AA- et A1 de NSIA Banque Côte d’Ivoire, perspectives stables, malgré la hausse du coût du risque.",
+  "tickers": [
+   "NSBC"
+  ]
+ },
+ {
+  "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production",
+  "link": "https://www.financialafrik.com/2026/12/25/sucrivoire-perte-9-72-milliards-septembre-2026-production/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-25T11:03:04+00:00",
+  "summary": "Sucrivoire enregistre une perte de 9,72 milliards FCFA à fin septembre et anticipe un exercice 2026 encore déficitaire malgré la hausse de la production.",
+  "tickers": [
+   "SCRC"
+  ]
+ },
+ {
   "title": "BRVM : AGL CI et NEI-CEDA brillent dans une séance écourtée par Noël",
   "link": "https://www.sikafinance.com/marches/brvm-agl-ci-et-nei-ceda-brillent-dans-une-seance-ecourtee-par-noël_66558",
   "source": "Sika Finance",
@@ -1188,26 +1208,6 @@
   "summary": "Dans le secteur du BTP, le calendrier d'exécution des marchés peut peser lourdement sur le rythme de l'activité et la formation des résultats. Pour S...",
   "tickers": [
    "STAC"
-  ]
- },
- {
-  "title": "Bank Of Africa Bénin : Le résultat net se stabilise à 15 milliards FCFA sur neuf mois",
-  "link": "https://www.sikafinance.com/premium/bank-of-africa-benin-le-resultat-net-se-stabilise-a-15-milliards-fcfa-sur-neuf-mois_65486",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-04T09:33:56+00:00",
-  "summary": "L'activité de BANK OF AFRICA Bénin a évolué dans une configuration contrastée au cours des neuf premiers mois de l'exercice 2026. L'établisseme...",
-  "tickers": [
-   "BOAC"
-  ]
- },
- {
-  "title": "AFIS 2026 : Proparco et l’Union européenne apportent une garantie de 10 millions USD à Ecobank RDC",
-  "link": "https://www.financialafrik.com/2026/11/04/afis-2026-proparco-et-lunion-europeenne-apportent-une-garantie-de-10-millions-usd-a-ecobank-rdc/",
-  "source": "Financial Afrik",
-  "publishedAt": "2026-11-04T05:09:20+00:00",
-  "summary": "À l’occasion de l’Africa Financial Summit (AFIS), qui se tient les 3 et 4 novembre 2026 à Luanda, en Angola, Proparco et le groupe Ecobank ont signé, ce mardi 3 novembre, un accord de garantie de portefeuille de 10 millions de dollars, avec le soutien de l’Uni",
-  "tickers": [
-   "ETIT"
   ]
  }
 ]
