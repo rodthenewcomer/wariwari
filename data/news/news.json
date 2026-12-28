@@ -1,5 +1,25 @@
 [
  {
+  "title": "BRVM : AGL Côte d’Ivoire bondit de 6,88 % et affiche 69,3 % de hausse en 2026",
+  "link": "https://www.financialafrik.com/2026/12/28/brvm-valeur-du-jour-agl-cote-divoire-hausse-69-pourcent-2026/",
+  "source": "Financial Afrik",
+  "publishedAt": "2026-12-28T15:57:03+00:00",
+  "summary": "AGL Côte d’Ivoire (SDSC) affiche 2 565 FCFA (+6,88 %) le 28 décembre et une hausse de 69,31 % depuis fin 2025, hors dividendes.",
+  "tickers": [
+   "SDSC"
+  ]
+ },
+ {
+  "title": "BRVM : Orange CI dynamise les indices avec 67 milliards FCFA de capitalisation",
+  "link": "https://www.sikafinance.com/marches/brvm-orange-ci-dynamise-les-indices-avec-67-milliards-fcfa-de-capitalisation_66593",
+  "source": "Sika Finance",
+  "publishedAt": "2026-12-28T15:26:00+00:00",
+  "summary": "La BRVM a ouvert la semaine dans le vert ce lundi 28 décembre, effaçant le repli de la séance écourtée du 24 décembre. Le BRVM-Composite gagne...",
+  "tickers": [
+   "ORAC"
+  ]
+ },
+ {
   "title": "Sénégal : Sonatel réagit à la sanction financière prononcée par l’ARTP",
   "link": "https://www.sikafinance.com/marches/senegal-sonatel-reagit-a-la-sanction-financiere-prononcee-par-lartp_66584",
   "source": "Sika Finance",
@@ -1189,26 +1209,6 @@
   "summary": "La BRVM termine la séance de ce mercredi sur une note légèrement négative, pénalisée par le repli de plusieurs valeurs, malgré quelques performances...",
   "tickers": [
    "NEIC"
-  ]
- },
- {
-  "title": "FILTISAC CI : les ventes bondissent de 40 %, mais le résultat reste sous pression",
-  "link": "https://www.sikafinance.com/premium/filtisac-ci-les-ventes-bondissent-de-40--mais-le-resultat-reste-sous-pression_65505",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-04T15:35:56+00:00",
-  "summary": "Avec 25,69 milliards FCFA de chiffre d'affaires sur neuf mois, FILTISAC CI affiche une forte accélération commerciale, sans parvenir à la traduire en...",
-  "tickers": [
-   "FTSC"
-  ]
- },
- {
-  "title": "Easy leasing : NSIA Banque Côte d’Ivoire et Rimco motors facilitent l’accès aux véhicules neufs",
-  "link": "https://www.sikafinance.com/marches/easy-leasing-nsia-banque-cote-divoire-et-rimco-motors-facilitent-lacces-aux-vehicules-neufs_65504",
-  "source": "Sika Finance",
-  "publishedAt": "2026-11-04T14:49:20+00:00",
-  "summary": "Jusqu'à 100 % du véhicule financé, sans apport initial exigé sous conditions &nbs...",
-  "tickers": [
-   "NSBC"
   ]
  }
 ]
