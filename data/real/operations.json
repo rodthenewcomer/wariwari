@@ -1,6 +1,16 @@
 {
   "avis": [
     {
+      "title": "Avis : Horaires de cotation du 31 décembre 2026",
+      "date": "2026-12-28",
+      "pdf": "https://www.brvm.org/sites/default/files/20261228_-_avis_ndeg372_brvmdg_-_horaires_de_cotation_du_31_decembre_2026.pdf"
+    },
+    {
+      "title": "Avis : Rappel, Vendredi 1er janvier 2027, jour férié",
+      "date": "2026-12-28",
+      "pdf": "https://www.brvm.org/sites/default/files/20261228_-_avis_ndeg371_brvmdg_-_rappel_jour_ferie_-_jour_de_lan.pdf"
+    },
+    {
       "title": "Avis : Calendrier de cotation 2027",
       "date": "2026-12-22",
       "pdf": "https://www.brvm.org/sites/default/files/20261221-_avis_ndeg369_-_calendrier_de_cotation_2027.pdf"
@@ -139,16 +149,6 @@
       "title": "Résultats de première cotation - BRIDGE BANK GROUP COTE D'IVOIRE (BBGC)",
       "date": "2026-09-25",
       "pdf": "https://www.brvm.org/sites/default/files/20260924_-_avis_ndeg285_brvmdg_-_resultats_de_premiere_cotation_-_bridge_bank_group_cote_divoire_bbgc.pdf"
-    },
-    {
-      "title": "« ETAT DU SENEGAL 6,40 % 2026-2029 », « ETAT DU SENEGAL 6,60 % 2026-2031 », « ETAT DU SENEGAL 6,75 % 2026-2033 » et « ETAT DU SENEGAL 6,95 % 2026-2036 »  : Résultats de première cotation",
-      "date": "2026-09-22",
-      "pdf": "https://www.brvm.org/sites/default/files/20260922_-_avis_ndeg277_brvmdg_-_resultats_de_premiere_cotation_-_etat_du_senegal_640_2026-2029_etat_du_senegal_660_2026-2031_etat_du_senegal_675_2026-2033_et_etat_du_senegal_695_2026-2036_.pdf"
-    },
-    {
-      "title": "SAPH CI : Avis de nomination",
-      "date": "2026-09-22",
-      "pdf": "https://www.brvm.org/sites/default/files/20260921_-_avis_de_nomination_-_saph_ci.pdf"
     }
   ],
   "operations": [
