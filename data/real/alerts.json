@@ -1,5 +1,115 @@
 [
  {
+  "id": "prix-CABC-2026-12-29-f85bd7d7b0",
+  "type": "prix",
+  "ticker": "CABC",
+  "title": "CABC : -7,34 % sur la séance",
+  "detail": "SICABLE CI clôture à 2 400 FCFA le 2026-12-29  contre 2 590 FCFA la séance précédente (2 143 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-CABC-2026-12-29-d1246a994b",
+  "type": "volume",
+  "ticker": "CABC",
+  "title": "Volume inhabituel sur CABC",
+  "detail": "2 143 titres SICABLE CI échangés le 2026-12-29  soit 3.0× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-CFAC-2026-12-29-f9625875ba",
+  "type": "prix",
+  "ticker": "CFAC",
+  "title": "CFAC : +6,78 % sur la séance",
+  "detail": "CFAO MOTORS CI clôture à 1 260 FCFA le 2026-12-29  contre 1 180 FCFA la séance précédente (398 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-FTSC-2026-12-29-0c6af4558e",
+  "type": "prix",
+  "ticker": "FTSC",
+  "title": "FTSC : +6,67 % sur la séance",
+  "detail": "FILTISAC CI clôture à 1 440 FCFA le 2026-12-29  contre 1 350 FCFA la séance précédente (321 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-LNBB-2026-12-29-9ca3f9fb25",
+  "type": "prix",
+  "ticker": "LNBB",
+  "title": "LNBB : -6,13 % sur la séance",
+  "detail": "LOTERIE NATIONALE DU BENIN clôture à 3 520 FCFA le 2026-12-29  contre 3 750 FCFA la séance précédente (1 769 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-NEIC-2026-12-29-fd671c16b6",
+  "type": "prix",
+  "ticker": "NEIC",
+  "title": "NEIC : +5,88 % sur la séance",
+  "detail": "NEI-CEDA CI clôture à 1 800 FCFA le 2026-12-29  contre 1 700 FCFA la séance précédente (1 058 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-PRSC-2026-12-29-f2c6cf29f1",
+  "type": "prix",
+  "ticker": "PRSC",
+  "title": "PRSC : +7,04 % sur la séance",
+  "detail": "TRACTAFRIC MOTORS CI clôture à 3 650 FCFA le 2026-12-29  contre 3 410 FCFA la séance précédente (160 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SDSC-2026-12-29-130b557c78",
+  "type": "prix",
+  "ticker": "SDSC",
+  "title": "SDSC : +6,24 % sur la séance",
+  "detail": "AFRICA GLOBAL LOGISTICS CI clôture à 2 725 FCFA le 2026-12-29  contre 2 565 FCFA la séance précédente (9 074 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-SMBC-2026-12-29-01c37c2d6a",
+  "type": "volume",
+  "ticker": "SMBC",
+  "title": "Volume inhabituel sur SMBC",
+  "detail": "3 738 titres SMB CI échangés le 2026-12-29  soit 5.1× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-UNLC-2026-12-29-7ed14a992a",
+  "type": "prix",
+  "ticker": "UNLC",
+  "title": "UNLC : -7,42 % sur la séance",
+  "detail": "UNILEVER CI clôture à 41 200 FCFA le 2026-12-29  contre 44 500 FCFA la séance précédente (10 titres échangés).",
+  "time": "2026-12-29T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "volume-BICB-2026-12-28-658d652235",
   "type": "volume",
   "ticker": "BICB",
@@ -381,39 +491,6 @@
   "detail": "UNILEVER CI clôture à 44 745 FCFA le 2026-12-22  contre 41 625 FCFA la séance précédente (4 titres échangés).",
   "time": "2026-12-22T15:30:00+00:00",
   "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-LNBB-2026-12-21-8ef758b2a7",
-  "type": "prix",
-  "ticker": "LNBB",
-  "title": "LNBB au plus bas 52 semaines",
-  "detail": "LOTERIE NATIONALE DU BENIN clôture à 3 505 FCFA le 2026-12-21 — sous son plus bas des 52 dernières semaines (3 650 FCFA).",
-  "time": "2026-12-21T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SDSC-2026-12-21-ce17b80dad",
-  "type": "prix",
-  "ticker": "SDSC",
-  "title": "SDSC : +6,22 % sur la séance",
-  "detail": "AFRICA GLOBAL LOGISTICS CI clôture à 2 135 FCFA le 2026-12-21  contre 2 010 FCFA la séance précédente (4 237 titres échangés).",
-  "time": "2026-12-21T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SIVC-2026-12-21-c0a2ba75d7",
-  "type": "prix",
-  "ticker": "SIVC",
-  "title": "SIVC : -5,72 % sur la séance",
-  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 400 FCFA le 2026-12-21  contre 1 485 FCFA la séance précédente (1 141 titres échangés).",
-  "time": "2026-12-21T15:30:00+00:00",
-  "severity": "warning",
   "active": true,
   "basis": "réel"
  },
