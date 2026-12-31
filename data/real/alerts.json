@@ -1,5 +1,115 @@
 [
  {
+  "id": "volume-BBGC-2026-12-30-6520db571e",
+  "type": "volume",
+  "ticker": "BBGC",
+  "title": "Volume inhabituel sur BBGC",
+  "detail": "36 199 titres BRIDGE BANK GROUP CI échangés le 2026-12-30  soit 3.9× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-BOAB-2026-12-30-1d50b246f5",
+  "type": "volume",
+  "ticker": "BOAB",
+  "title": "Volume inhabituel sur BOAB",
+  "detail": "48 253 titres BANK OF AFRICA BN échangés le 2026-12-30  soit 13.3× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-BOABF-2026-12-30-fc37c425b3",
+  "type": "volume",
+  "ticker": "BOABF",
+  "title": "Volume inhabituel sur BOABF",
+  "detail": "11 692 titres BANK OF AFRICA BF échangés le 2026-12-30  soit 5.0× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-CABC-2026-12-30-d1246a994b",
+  "type": "volume",
+  "ticker": "CABC",
+  "title": "Volume inhabituel sur CABC",
+  "detail": "2 507 titres SICABLE CI échangés le 2026-12-30  soit 3.3× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-LNBB-2026-12-30-1764005f2b",
+  "type": "prix",
+  "ticker": "LNBB",
+  "title": "LNBB : +5,97 % sur la séance",
+  "detail": "LOTERIE NATIONALE DU BENIN clôture à 3 730 FCFA le 2026-12-30  contre 3 520 FCFA la séance précédente (150 titres échangés).",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-ONTBF-2026-12-30-2d9b3d6d65",
+  "type": "volume",
+  "ticker": "ONTBF",
+  "title": "Volume inhabituel sur ONTBF",
+  "detail": "21 779 titres ONATEL BF échangés le 2026-12-30  soit 4.7× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-ORAC-2026-12-30-423474f1b3",
+  "type": "volume",
+  "ticker": "ORAC",
+  "title": "Volume inhabituel sur ORAC",
+  "detail": "9 187 titres ORANGE COTE D'IVOIRE échangés le 2026-12-30  soit 4.0× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "info",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-PRSC-2026-12-30-180a481eb3",
+  "type": "prix",
+  "ticker": "PRSC",
+  "title": "PRSC : +6,85 % sur la séance",
+  "detail": "TRACTAFRIC MOTORS CI clôture à 3 900 FCFA le 2026-12-30  contre 3 650 FCFA la séance précédente (701 titres échangés).",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "positive",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "prix-SIVC-2026-12-30-7a26d0ca5d",
+  "type": "prix",
+  "ticker": "SIVC",
+  "title": "SIVC : -7,33 % sur la séance",
+  "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 390 FCFA le 2026-12-30  contre 1 500 FCFA la séance précédente (3 148 titres échangés).",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
+  "id": "volume-UNXC-2026-12-30-7d3b3b14fc",
+  "type": "volume",
+  "ticker": "UNXC",
+  "title": "Volume inhabituel sur UNXC",
+  "detail": "23 364 titres UNIWAX CI échangés le 2026-12-30  soit 6.1× la moyenne des 30 séances précédentes.",
+  "time": "2026-12-30T15:30:00+00:00",
+  "severity": "warning",
+  "active": true,
+  "basis": "réel"
+ },
+ {
   "id": "prix-CABC-2026-12-29-f85bd7d7b0",
   "type": "prix",
   "ticker": "CABC",
@@ -414,72 +524,6 @@
   "detail": "ERIUM CI (Ex AIR LIQUIDE CI) clôture à 1 495 FCFA le 2026-12-23  contre 1 400 FCFA la séance précédente (556 titres échangés).",
   "time": "2026-12-23T15:30:00+00:00",
   "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "volume-BICB-2026-12-22-658d652235",
-  "type": "volume",
-  "ticker": "BICB",
-  "title": "Volume inhabituel sur BICB",
-  "detail": "31 194 titres BIIC BN échangés le 2026-12-22  soit 5.9× la moyenne des 30 séances précédentes.",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-NEIC-2026-12-22-0a8b32584b",
-  "type": "prix",
-  "ticker": "NEIC",
-  "title": "NEIC : -5,6 % sur la séance",
-  "detail": "NEI-CEDA CI clôture à 1 600 FCFA le 2026-12-22  contre 1 695 FCFA la séance précédente (1 704 titres échangés).",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SAFC-2026-12-22-7d4b98a437",
-  "type": "prix",
-  "ticker": "SAFC",
-  "title": "SAFC au plus bas 52 semaines",
-  "detail": "SAFCA CI clôture à 2 500 FCFA le 2026-12-22 — sous son plus bas des 52 dernières semaines (2 550 FCFA).",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "warning",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "volume-SAFC-2026-12-22-7bc31cf9ea",
-  "type": "volume",
-  "ticker": "SAFC",
-  "title": "Volume inhabituel sur SAFC",
-  "detail": "12 008 titres SAFCA CI échangés le 2026-12-22  soit 3.3× la moyenne des 30 séances précédentes.",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "info",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "prix-SDSC-2026-12-22-868ccc98c2",
-  "type": "prix",
-  "ticker": "SDSC",
-  "title": "SDSC : +6,32 % sur la séance",
-  "detail": "AFRICA GLOBAL LOGISTICS CI clôture à 2 270 FCFA le 2026-12-22  contre 2 135 FCFA la séance précédente (8 306 titres échangés).",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "positive",
-  "active": true,
-  "basis": "réel"
- },
- {
-  "id": "volume-SMBC-2026-12-22-01c37c2d6a",
-  "type": "volume",
-  "ticker": "SMBC",
-  "title": "Volume inhabituel sur SMBC",
-  "detail": "3 085 titres SMB CI échangés le 2026-12-22  soit 4.0× la moyenne des 30 séances précédentes.",
-  "time": "2026-12-22T15:30:00+00:00",
-  "severity": "info",
   "active": true,
   "basis": "réel"
  },
